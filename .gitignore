@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.xlsx
+*.xls
+results/predictions.csv
+results/folds.csv
